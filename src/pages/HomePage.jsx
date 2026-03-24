@@ -57,6 +57,7 @@ const HomePage = () => {
         <h2 className="text-2xl md:text-5xl font-bold mt-2 text-center md:text-left">
           Popular Food Items
         </h2>
+        <></>
 
         {/* Food Grid */}
         <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mt-10">
